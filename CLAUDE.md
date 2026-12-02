@@ -26,7 +26,8 @@ Every page has `title` (the search title, how people ask, 50 to 60 characters wh
 
 ## Components
 
-- Every example prompt is a `<Prompt description={"..."} actions={["copy"]}>` with the same text as children, so readers can copy it. Four or more in a row go in `<Columns cols={2}>`. Never a blockquote.
+- On task pages, example prompts are `<Prompt description={"..."} actions={["copy"]}>` with the same text as children. Four or more in a row go in `<Columns cols={2}>`. Never a blockquote. Only use a Prompt card for a prompt that works as written on anyone's video; if it needs the reader's own details (their name, a moment in their video), write it as an inline quoted example in prose instead.
+- The `first-video` overview has no Prompt cards. It describes what to ask in prose, because readers aren't following along with the same footage.
 - Numbered procedures use `<Steps>`. Mac vs Windows, Claude vs ChatGPT, or one editor vs another use `<Tabs>`. The same command for several tools uses `<CodeGroup>`.
 - `<Warning>` only for things that lose work or can't be undone, `<Tip>` for a fix people won't find on their own, `<Note>` for context, `<Info>` for plan requirements. At most two callouts on a page.
 - Plan-gated pages show `<Badge>` for the plans that include them.
