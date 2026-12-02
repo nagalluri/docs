@@ -1,10 +1,10 @@
 ---
 title: "How video editing with AI works in Daydream, step by step"
 sidebarTitle: "How an edit works"
-description: "See how an edit goes in Daydream: import footage, transcribe it, have Claude or ChatGPT cut silences and add B-roll, add captions, then export."
+description: "See how an edit goes in Daydream: import footage, transcribe it, have Claude or ChatGPT cut silences and add B-roll, captions and graphics, then export."
 ---
 
-Most edits in Daydream follow the same steps: import, transcribe, cut, add B-roll, caption and export. Here's what each one looks like.
+Most edits in Daydream follow the same steps: import, transcribe, cut, add B-roll, caption, add graphics and export. Here's what each one looks like.
 
 If you haven't yet, [install Daydream](/install) and [connect Claude or ChatGPT](/connect-claude-chatgpt) first.
 
@@ -70,6 +70,21 @@ If you haven't yet, [install Daydream](/install) and [connect Claude or ChatGPT]
 
     To change how they look, ask for a style ("one word at a time, the current word in yellow") or select a caption and edit its style in **Properties**. [Add captions](/style/captions) has more.
   </Step>
+  <Step title="Add graphics">
+    Describe the graphic you want in the chat:
+
+    <Prompt description={"Add a lower third with my name and title when I first appear."} actions={["copy"]}>
+    Add a lower third with my name and title when I first appear.
+    </Prompt>
+
+    For anything bigger than a simple title, like an animated end card or a chart, the AI first describes its plan and waits for you to approve it. Then it builds the graphic as a clip on the track above your footage and checks that it reads clearly over your video.
+
+    <Frame caption="A lower third the AI built from one sentence.">
+      <video autoPlay muted loop playsInline className="w-full rounded-xl" src="/images/guide/graphics-lower-third.mp4" aria-label="A lower third the AI built from one sentence." style={{ maxWidth: '320px', margin: '0 auto' }}></video>
+    </Frame>
+
+    To change it, say what's different ("make the name bigger", "move it to the left"). [Add motion graphics](/style/motion-graphics) has more.
+  </Step>
   <Step title="Export">
     Click **Export**, choose **Video**, and pick **TikTok/Reels** (or **YouTube** for a horizontal video). Click **Export to file**, choose where to save it, and wait for **Export complete**.
   </Step>
@@ -82,4 +97,5 @@ The Related pages below cover each step in more depth.
 - [How to work with the AI](/ai/work-with-the-ai)
 - [Remove silences, pauses and filler words](/edit/remove-silences)
 - [Add B-roll](/edit/add-b-roll)
+- [Add motion graphics](/style/motion-graphics)
 - [Export a video](/finish/export)
