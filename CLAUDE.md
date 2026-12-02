@@ -16,7 +16,7 @@ Short-form creators, mostly from Instagram, editing on their own. Most are not p
 
 ## Page types
 
-Every page is one of: tutorial (`first-video` only), how-to (most pages), reference (`help/plans-and-limits`, `help/keyboard-shortcuts`), or troubleshooting. Don't mix. Option lists go in tables, not prose.
+Every page is one of: how-to (most pages, including the `first-video` overview), reference (`help/plans-and-limits`, `help/keyboard-shortcuts`), or troubleshooting. Don't mix. Option lists go in tables, not prose.
 
 Task pages follow the same shape: answer in the first sentence, 2 to 3 example prompts, then how to do it by hand, then limits, then related pages.
 
