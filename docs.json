@@ -47,8 +47,7 @@
           "style/zoom-effects",
           "style/color-grading",
           "style/background-and-text-behind",
-          "style/effects",
-          "style/custom-effects-and-transitions"
+          "style/effects"
         ]
       },
       {
@@ -141,6 +140,10 @@
     {
       "source": "/guides/connect-mcp",
       "destination": "/ai/connect-other-ai-tools"
+    },
+    {
+      "source": "/style/custom-effects-and-transitions",
+      "destination": "/style/effects"
     }
   ]
 }
