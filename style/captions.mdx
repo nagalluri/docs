@@ -11,19 +11,7 @@ To add captions in Daydream, transcribe your video, then click the captions butt
 You need a transcript first (see [edit by transcript](/edit/remove-silences)). Then either:
 
 - click the captions button in the timeline toolbar (its tooltip says **Generate captions from transcript**), or
-- ask the AI:
-
-<Prompt description={"Add captions."} actions={["copy"]}>
-Add captions.
-</Prompt>
-
-<Prompt description={"Add captions, one sentence per line."} actions={["copy"]}>
-Add captions, one sentence per line.
-</Prompt>
-
-<Prompt description={"Add captions, three words at a time."} actions={["copy"]}>
-Add captions, three words at a time.
-</Prompt>
+- ask the AI to add them.
 
 <Frame caption="One click on the captions button. The spoken word is highlighted as it plays.">
   <video autoPlay muted loop playsInline className="w-full rounded-xl" src="/images/guide/ui-captions.mp4" aria-label="One click on the captions button. The spoken word is highlighted as it plays."></video>
@@ -55,21 +43,7 @@ To move or resize captions, drag them in the preview. With **Apply to all captio
 
 ## Design a custom style with AI
 
-For anything the settings don't cover, describe the look:
-
-<Prompt description={"One word at a time, big and bold, with each word popping in."} actions={["copy"]}>
-One word at a time, big and bold, with each word popping in.
-</Prompt>
-
-<Prompt description={"White text on a black pill, with the current word in yellow."} actions={["copy"]}>
-White text on a black pill, with the current word in yellow.
-</Prompt>
-
-<Prompt description={"Podcast-clip captions: big, centered, two lines at most, with a soft shadow."} actions={["copy"]}>
-Podcast-clip captions: big, centered, two lines at most, with a soft shadow.
-</Prompt>
-
-The AI writes a custom caption style for your project, with its own animation. Ask for changes the same way ("smaller", "less bounce", "move them higher").
+For anything the settings don't cover, describe the look you want: how many words show at once, the colors, a background behind the text, and how words animate in. For example, "one word at a time, big and bold, with each word popping in". The AI writes a custom caption style for your project, with its own animation. Ask for changes the same way ("smaller", "less bounce", "move them higher").
 
 <Columns cols={2}>
 <Frame caption="The default style, with the spoken word in yellow.">

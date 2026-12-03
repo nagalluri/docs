@@ -18,7 +18,7 @@ Short-form creators, mostly from Instagram, editing on their own. Most are not p
 
 Every page is one of: how-to (most pages, including the `first-video` overview), reference (`help/plans-and-limits`, `help/keyboard-shortcuts`), or troubleshooting. Don't mix. Option lists go in tables, not prose.
 
-Task pages follow the same shape: answer in the first sentence, 2 to 3 example prompts, then how to do it by hand, then limits, then related pages.
+Task pages follow the same shape: answer in the first sentence, what you can ask the AI for (with a few example requests as references), then how to do it by hand, then limits, then related pages.
 
 ## Frontmatter
 
@@ -26,8 +26,7 @@ Every page has `title` (the search title, how people ask, 50 to 60 characters wh
 
 ## Components
 
-- On task pages, example prompts are `<Prompt description={"..."} actions={["copy"]}>` with the same text as children. Four or more in a row go in `<Columns cols={2}>`. Never a blockquote. Only use a Prompt card for a prompt that works as written on anyone's video; if it needs the reader's own details (their name, a moment in their video), write it as an inline quoted example in prose instead.
-- The `first-video` overview has no Prompt cards. It describes what to ask in prose, because readers aren't following along with the same footage.
+- No `<Prompt>` cards. Example requests are references, not scripts to copy: write them as short inline quotes in prose, or as a "What you can ask for" table (what you want | for example). Pages describe what the AI can do, not a sequence of exact prompts to type.
 - Numbered procedures use `<Steps>`. Mac vs Windows, Claude vs ChatGPT, or one editor vs another use `<Tabs>`. The same command for several tools uses `<CodeGroup>`.
 - `<Warning>` only for things that lose work or can't be undone, `<Tip>` for a fix people won't find on their own, `<Note>` for context, `<Info>` for plan requirements. At most two callouts on a page.
 - Plan-gated pages show `<Badge>` for the plans that include them.

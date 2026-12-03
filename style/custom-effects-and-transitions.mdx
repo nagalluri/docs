@@ -8,23 +8,7 @@ If a look isn't in Daydream's [built-in effects](/style/effects), describe it an
 
 ## Ask for a look
 
-<Columns cols={2}>
-<Prompt description={"Make this clip look like an old CRT TV."} actions={["copy"]}>
-Make this clip look like an old CRT TV.
-</Prompt>
-
-<Prompt description={"Add a halftone effect, like a comic book."} actions={["copy"]}>
-Add a halftone effect, like a comic book.
-</Prompt>
-
-<Prompt description={"Give the intro a chromatic aberration glitch that gets stronger toward the end."} actions={["copy"]}>
-Give the intro a chromatic aberration glitch that gets stronger toward the end.
-</Prompt>
-
-<Prompt description={"Turn the B-roll into pixel art."} actions={["copy"]}>
-Turn the B-roll into pixel art.
-</Prompt>
-</Columns>
+Describe the look you want, like an old CRT TV, a comic-book halftone, a chromatic aberration glitch that builds toward the end, or pixel art.
 
 <Columns cols={2}>
 <Frame caption="Make this clip look like an old CRT TV.">
@@ -39,47 +23,19 @@ The AI writes the effect, checks that it runs smoothly on your computer, and app
 
 ## Adjust it
 
-Custom effects come with settings the AI can tune, like strength, color or size:
-
-<Prompt description={"Make the scanlines thinner and less dark."} actions={["copy"]}>
-Make the scanlines thinner and less dark.
-</Prompt>
-
-<Prompt description={"Change the halftone dots to pink."} actions={["copy"]}>
-Change the halftone dots to pink.
-</Prompt>
+Custom effects come with settings the AI can tune, like strength, color or size. Ask for changes the way you'd describe them, like "thinner scanlines" or "pink dots".
 
 You can also ask to change how it works ("make it flicker less") and the AI edits the effect. Every clip using it updates at once, and it's one undo step.
 
 ## Only the background, or only the person
 
-Custom effects can use the same cutout as [background blur](/style/background-and-text-behind), so they can affect one part of the frame:
-
-<Prompt description={"Add grain only to the background, not to me."} actions={["copy"]}>
-Add grain only to the background, not to me.
-</Prompt>
-
-<Prompt description={"Wash the background in blue and keep me in normal color."} actions={["copy"]}>
-Wash the background in blue and keep me in normal color.
-</Prompt>
+Custom effects can use the same cutout as [background blur](/style/background-and-text-behind), so they can affect one part of the frame, like grain only on the background, or a blue wash behind you while you stay in normal color.
 
 The first time an effect like this runs on a clip, Daydream analyzes the clip to find you, which takes about 2 minutes per minute of footage.
 
 ## Transitions
 
-Daydream doesn't have a transitions menu, but the AI can make any transition you can describe:
-
-<Prompt description={"Add a whip-pan transition between these two clips."} actions={["copy"]}>
-Add a whip-pan transition between these two clips.
-</Prompt>
-
-<Prompt description={"Make an ink-bleed transition into the B-roll."} actions={["copy"]}>
-Make an ink-bleed transition into the B-roll.
-</Prompt>
-
-<Prompt description={"Use a glitch transition between every cut in the montage."} actions={["copy"]}>
-Use a glitch transition between every cut in the montage.
-</Prompt>
+Daydream doesn't have a transitions menu, but the AI can make any transition you can describe, like a whip pan, an ink bleed into the B-roll, or a glitch on every cut of a montage.
 
 To build a transition, the AI overlaps the next clip with the current one on the track above and blends between them. For a plain fade, it uses opacity instead, as described in [add zooms and camera moves](/style/zoom-effects#fades-and-crossfades).
 
@@ -89,19 +45,7 @@ To build a transition, the AI overlaps the next clip with the current one on the
 
 ## Effects that move with the music
 
-Custom effects can react to the song on your timeline: hitting on every beat, or growing with how loud the music is.
-
-<Prompt description={"Add a zoom punch on every beat."} actions={["copy"]}>
-Add a zoom punch on every beat.
-</Prompt>
-
-<Prompt description={"Make the background glow pulse with the music."} actions={["copy"]}>
-Make the background glow pulse with the music.
-</Prompt>
-
-<Prompt description={"Flash and shake the frame on the drop."} actions={["copy"]}>
-Flash and shake the frame on the drop.
-</Prompt>
+Custom effects can react to the song on your timeline: hitting on every beat, or growing with how loud the music is. You can ask for a zoom punch on every beat, a background glow that pulses with the music, or a flash and shake on the drop.
 
 <Frame caption="A zoom punch and flash on every beat, written as a custom effect.">
   <video controls playsInline preload="metadata" className="w-full rounded-xl" style={{ maxWidth: '320px', margin: '0 auto' }} src="/images/guide/custom-beat-pulse.mp4#t=0.1" aria-label="A zoom punch and flash on every beat, written as a custom effect."></video>
