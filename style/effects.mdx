@@ -1,12 +1,12 @@
 ---
 title: "How to add VHS, glitch and custom video effects with AI"
 sidebarTitle: "Add effects"
-description: "Add VHS, glitch, film grain, face blur, transitions and any look you can describe in Daydream. Ask Claude or ChatGPT and the AI builds the effect on your clip."
+description: "Add VHS, glitch, film grain, face blur and any look you can describe in Daydream. Ask Claude or ChatGPT and the AI builds the effect on your clip."
 ---
 
 To add an effect in Daydream, describe it to the AI: "add film grain", "make this clip look like an old VHS tape", or "blur the license plate". The AI builds the effect for the clips you mean, and you can ask for it stronger, weaker or gone at any time.
 
-There's no effects menu to pick from. Anything you can describe, the AI can make, from a light vignette to a CRT screen or a glitch transition. Here are some of the looks people ask for, all made on the same clip:
+There's no effects menu to pick from. Anything you can describe, the AI can make, from a light vignette to a CRT screen or a glitch. Here are some of the looks people ask for, all made on the same clip:
 
 <Columns cols={3}>
 <Frame caption="Film grain">
@@ -88,13 +88,9 @@ An effect can use the same cutout as [background blur](/style/background-and-tex
 
 The first time an effect like this runs on a clip, Daydream analyzes the clip to find you, which takes about 2 minutes per minute of footage.
 
-## How to add transitions
+## Transitions
 
-There's no transitions menu, but the AI can make any transition you can describe, like a whip pan, an ink bleed into the B-roll, or a glitch on every cut of a montage. It overlaps the next clip with the current one and blends between them. For a plain fade or crossfade, it uses opacity instead, as described in [add zooms and camera moves](/style/zoom-effects#fades-and-crossfades).
-
-<Frame caption="A glowing wipe from the speaker to B-roll.">
-  <video autoPlay muted loop playsInline className="w-full rounded-xl" style={{ maxWidth: '320px', margin: '0 auto' }} src="/images/guide/custom-transition.mp4" aria-label="A glowing wipe transition from the speaker to B-roll"></video>
-</Frame>
+Transitions between clips, from crossfades to whip pans and glitch cuts, have their own page: [add transitions](/style/transitions).
 
 ## Effects that move with the music
 
@@ -113,7 +109,7 @@ Effects go on the clips you ask about, so captions and titles stay clean. Some, 
 MP4 exports include every effect. When you send your edit to Premiere Pro, DaVinci Resolve, Final Cut Pro or CapCut:
 
 - effects on clips are rendered into new video files while **Keep color grade & effects** is on (the default)
-- transitions and effects that move with the music go on a new track above the original clip, which stays underneath so you can still edit it
+- effects that move with the music go on a new track above the original clip, which stays underneath so you can still edit it
 - motion blur, window frames and effects over the whole frame aren't included
 
 ## Good to know

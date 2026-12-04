@@ -47,7 +47,8 @@
           "style/zoom-effects",
           "style/color-grading",
           "style/background-and-text-behind",
-          "style/effects"
+          "style/effects",
+          "style/transitions"
         ]
       },
       {
