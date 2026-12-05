@@ -146,5 +146,11 @@
       "source": "/style/custom-effects-and-transitions",
       "destination": "/style/effects"
     }
-  ]
+  ],
+  "integrations": {
+    "posthog": {
+      "apiKey": "phc_wj1Cqbi332cA0MYY9vRGr8zahUChZzNjg3OgYMx2T1k",
+      "sessionRecording": true
+    }
+  }
 }
