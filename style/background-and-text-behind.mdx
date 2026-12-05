@@ -1,7 +1,7 @@
 ---
-title: "How to blur or remove a video background and put text behind a person"
+title: "Blur or remove a video background and put text behind you"
 sidebarTitle: "Blur your background and put text behind you"
-description: "Blur, remove or replace the background of a video in Daydream without a green screen, put text behind a person, and fix the cutout when it gets an edge wrong."
+description: "Blur, remove or replace a video background in Daydream without a green screen, put text behind a person, and fix the cutout when an edge looks wrong."
 ---
 
 To blur or remove your background in Daydream, ask the AI: "blur my background" or "remove my background and put this image behind me". Daydream cuts you out of every frame on your own computer, follows you as you move, and applies the effect only where it should. No green screen needed.
@@ -18,13 +18,30 @@ To blur or remove your background in Daydream, ask the AI: "blur my background" 
 | "Outline me" | A sticker-style stroke or soft glow around you. |
 | "Put the title behind me" | Text behind your head and shoulders, in front of the background. |
 
-{/* Visual: loops of background blur, replaced background, color pop, outline and text behind, same clip each time */}
+<Columns cols={3}>
+<Frame caption="Blur my background">
+  <video autoPlay muted loop playsInline className="w-full rounded-xl" src="/images/guide/bg-background-blur.mp4" aria-label="Blur my background"></video>
+</Frame>
+<Frame caption="Replace my background with a video">
+  <video autoPlay muted loop playsInline className="w-full rounded-xl" src="/images/guide/bg-background-replace.mp4" aria-label="Replace my background with a video"></video>
+</Frame>
+<Frame caption="Put me on a solid color">
+  <video autoPlay muted loop playsInline className="w-full rounded-xl" src="/images/guide/bg-background-color.mp4" aria-label="Put me on a solid color"></video>
+</Frame>
+<Frame caption="Color pop">
+  <video autoPlay muted loop playsInline className="w-full rounded-xl" src="/images/guide/bg-color-pop.mp4" aria-label="Color pop"></video>
+</Frame>
+<Frame caption="Outline me">
+  <video autoPlay muted loop playsInline className="w-full rounded-xl" src="/images/guide/bg-subject-outline.mp4" aria-label="Outline me"></video>
+</Frame>
+<Frame caption="Put the title behind me">
+  <video autoPlay muted loop playsInline className="w-full rounded-xl" src="/images/guide/bg-text-behind.mp4" aria-label="Put the title behind me"></video>
+</Frame>
+</Columns>
 
 ## Text behind you
 
-> Put a big "HOW I SAVE $1,000 A MONTH" behind me.
-
-> Put the captions behind me.
+Ask for any title behind you, like "put a big HOW I SAVE $1,000 A MONTH behind me", or ask for your captions behind you.
 
 The AI places the text on a track above your footage and tucks it behind you. It works best with big, bold, condensed type that your head clearly overlaps. Your head hiding part of a word is the look, so the AI keeps each word whole and in one line rather than splitting it around you. If too much is hidden to read, ask for it smaller or higher.
 
@@ -38,25 +55,13 @@ Once a clip is analyzed, switching between these effects or changing them is ins
 
 ## Choose who or what stays in front
 
-By default, the cutout keeps every person in the frame. Tell the AI if you want something different:
-
-> Only keep the person on the left.
-
-> Keep the mic and the ring light in front of me too.
-
-> Keep the product I'm holding.
+By default, the cutout keeps every person in the frame. Tell the AI if you want something different, like only the person on the left, or you plus the mic, ring light or product you're holding.
 
 Changing what's kept means analyzing the clip again.
 
 ## Fix a cutout that looks wrong
 
-If an edge isn't right, describe what you see:
-
-> My hand disappears when I wave.
-
-> The cutout spills onto the desk.
-
-> There's a halo around my hair.
+If an edge isn't right, describe what you see, like a hand that disappears when you wave, a cutout that spills onto the desk, or a halo around your hair.
 
 The AI zooms in on the problem, then fixes it: removing things that shouldn't be there, adding things that should, or tightening or softening the edge. It checks the same frames again before telling you it's fixed.
 
@@ -73,4 +78,3 @@ MP4 exports include everything as you see it. When you send your edit to Premier
 
 - [Add effects](/style/effects)
 - [Add captions](/style/captions)
-- [Make your own effects and transitions](/style/custom-effects-and-transitions)

@@ -1,0 +1,59 @@
+---
+title: "How to add video transitions and crossfades with AI"
+sidebarTitle: "Add transitions"
+description: "Add crossfades, fades to black, whip pans, glitch cuts and any transition you can describe in Daydream. Ask Claude or ChatGPT and the AI builds it."
+---
+
+To add a transition in Daydream, tell the AI which cut you mean and what you want there, like "crossfade between these two clips" or "a whip pan into the B-roll". There's no transitions menu to pick from, so you can ask for any transition you can describe, and the AI builds it between your clips.
+
+<Frame caption="A glowing wipe from the speaker to B-roll.">
+  <video autoPlay muted loop playsInline className="w-full rounded-xl" style={{ maxWidth: '320px', margin: '0 auto' }} src="/images/guide/custom-transition.mp4" aria-label="A glowing wipe transition from the speaker to B-roll"></video>
+</Frame>
+
+## What transitions can you ask for?
+
+These are examples, not a fixed list. Describe the transition in your own words.
+
+| Transition | What it looks like | For example |
+|---|---|---|
+| Crossfade | One clip dissolves into the next | "crossfade between these two clips" |
+| Fade in or out | The video fades in from black or out to black | "fade in from black at the start and out at the end" |
+| Wipe | An edge sweeps across the frame and reveals the next clip | "a soft wipe from left to right into the B-roll" |
+| Whip pan | A fast blurred slide, like the camera whipping to the next shot | "a whip pan between these two shots" |
+| Zoom | The picture zooms through into the next clip | "a zoom transition into the next scene" |
+| Glitch | Row tearing and color split on the cut | "a glitch on every cut in the montage" |
+| Light leak or film burn | A flash of warm light over the cut | "a film burn into the last shot" |
+| Ink bleed or dissolve | The next clip spreads in through a pattern | "an ink bleed into the B-roll" |
+
+You can point at one cut ("the cut at 0:12"), a few ("between the B-roll shots"), or all of them ("on every cut").
+
+## Crossfades and fades to black
+
+Crossfades and fades are the simplest transitions. The AI makes them with opacity keyframes, the same keyframes it uses for zooms and slides, so you can see them on the clip and adjust them by hand. A crossfade overlaps the two clips and fades the top one in. A fade from black fades the first clip in from nothing, and a fade to black fades the last clip out.
+
+Ask for a length if you want one ("a 1 second crossfade"). For keyframes by hand and other moves that use them, see [add zooms and camera moves](/style/zoom-effects#fades-and-crossfades).
+
+## How other transitions work
+
+For anything beyond a fade, the AI writes the transition for your project. It moves the incoming clip to the track above and starts it a little before the outgoing clip ends, then blends the two over that overlap. It checks that the transition plays smoothly on your computer, and looks at frames from it before telling you it's done.
+
+To change one, say what's different: "make it faster", "less blur", "wipe from the right instead". Every cut using that transition updates at once.
+
+## Transitions on the beat
+
+In a montage cut to music, transitions can land on the beats, like a glitch or a flash on every bar. See [edit to the beat](/edit/edit-to-the-beat).
+
+## Good to know
+
+- Both clips' sound plays during the overlap. For speech, keep transitions short, or ask the AI to fade the audio across them too.
+- Transitions belong to the project they were made in. To use the same one in another project, ask for it again, or save the steps in a [recipe](/automate/recipes).
+
+## Transitions in exports
+
+MP4 exports include every transition. When you send your edit to Premiere Pro, DaVinci Resolve, Final Cut Pro or CapCut, crossfades and fades come across as opacity changes you can still edit, and other transitions are rendered as a short clip on their own track over the cut, with your original clips left underneath.
+
+## Related pages
+
+- [Add zooms and camera moves](/style/zoom-effects)
+- [Add effects](/style/effects)
+- [Edit to the beat](/edit/edit-to-the-beat)

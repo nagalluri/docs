@@ -16,13 +16,22 @@ Short-form creators, mostly from Instagram, editing on their own. Most are not p
 
 ## Page types
 
-Every page is one of: tutorial (`first-video` only), how-to (most pages), reference (`help/plans-and-limits`, `help/keyboard-shortcuts`), or troubleshooting. Don't mix. Option lists go in tables, not prose.
+Every page is one of: how-to (most pages, including the `first-video` overview), reference (`help/plans-and-limits`, `help/keyboard-shortcuts`), or troubleshooting. Don't mix. Option lists go in tables, not prose.
 
-Task pages follow the same shape: answer in the first sentence, 2 to 3 example prompts, then how to do it by hand, then limits, then related pages.
+Task pages follow the same shape: answer in the first sentence, what you can ask the AI for (with a few example requests as references), then how to do it by hand, then limits, then related pages.
 
 ## Frontmatter
 
 Every page has `title` (the search title, how people ask, 50 to 60 characters where possible), `sidebarTitle` (short, the sidebar label) and `description` (130 to 160 characters, active voice, names Claude and ChatGPT where it fits).
+
+## Components
+
+- No `<Prompt>` cards. Example requests are references, not scripts to copy: write them as short inline quotes in prose, or as a "What you can ask for" table (what you want | for example). Pages describe what the AI can do, not a sequence of exact prompts to type.
+- Numbered procedures use `<Steps>`. Mac vs Windows, Claude vs ChatGPT, or one editor vs another use `<Tabs>`. The same command for several tools uses `<CodeGroup>`.
+- `<Warning>` only for things that lose work or can't be undone, `<Tip>` for a fix people won't find on their own, `<Note>` for context, `<Info>` for plan requirements. At most two callouts on a page.
+- Plan-gated pages show `<Badge>` for the plans that include them.
+- Troubleshooting entries are `<Accordion>`s inside an `<AccordionGroup>` under each area's H2. Titles are the exact message.
+- Media goes in `<Frame caption="...">`. Muted loops: `autoPlay muted loop playsInline`. Anything with sound: `controls`.
 
 ## Voice
 

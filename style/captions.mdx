@@ -1,7 +1,7 @@
 ---
 title: "How to add captions and subtitles to a video automatically"
 sidebarTitle: "Add captions"
-description: "Generate captions from your transcript in Daydream, choose how they split into lines, highlight the spoken word, and ask Claude or ChatGPT to design a custom animated style."
+description: "Generate captions from your transcript in Daydream, highlight the spoken word, and ask Claude or ChatGPT to design a custom animated caption style."
 ---
 
 To add captions in Daydream, transcribe your video, then click the captions button in the timeline toolbar or ask the AI to "add captions". Daydream builds them from your transcript, timed word by word, on their own **CC** track. The same steps work for subtitles.
@@ -11,17 +11,19 @@ To add captions in Daydream, transcribe your video, then click the captions butt
 You need a transcript first (see [edit by transcript](/edit/remove-silences)). Then either:
 
 - click the captions button in the timeline toolbar (its tooltip says **Generate captions from transcript**), or
-- ask the AI:
+- ask the AI to add them.
 
-> Add captions.
-
-> Add captions, one sentence per line.
-
-> Add captions, three words at a time.
+<Frame caption="One click on the captions button. The spoken word is highlighted as it plays.">
+  <video aria-label="One click on the captions button. The spoken word is highlighted as it plays" src="/videos/generate-captions-demo.mp4" controls />
+</Frame>
 
 By default, each caption holds up to 6 words. You can ask for full sentences, splits at natural pauses like commas, or any number of words.
 
-If you cut more of the video after adding captions, ask the AI to "regenerate the captions", or use the regenerate button in the timeline toolbar (**Regenerate captions from current transcript**). Regenerating rebuilds every caption from the current transcript, so text you edited on individual captions is replaced.
+If you cut more of the video after adding captions, ask the AI to "regenerate the captions", or use the regenerate button in the timeline toolbar (**Regenerate captions from current transcript**).
+
+<Warning>
+Regenerating rebuilds every caption from the current transcript, so text you edited on individual captions is replaced.
+</Warning>
 
 ## Change how captions look
 
@@ -35,25 +37,38 @@ Every caption in a project shares one style. Select any caption and open **Prope
 | **Distance from bottom** | How high the captions sit |
 | **Fade duration** | How quickly each caption fades in and out |
 
-The built-in fonts are Inter, Montserrat, Poppins, Playfair Display, Bebas Neue, Oswald and JetBrains Mono. Fonts installed on your computer are listed under **System Fonts**. The built-in fonts load from the internet, so you need a connection the first time you use them.
+The built-in fonts are Inter, Montserrat, Poppins, Playfair Display, Bebas Neue, Oswald and JetBrains Mono. Fonts installed on your computer are listed under **System Fonts**. 
+
+You can also use any font from Google Fonts. Ask Claude or ChatGPT to use it by name (for example, "use Space Grotesk for the captions") and it will be added to your caption style.
+
+The built-in and Google fonts load from the internet, so you need a connection the first time you use them.
 
 To move or resize captions, drag them in the preview. With **Apply to all captions** on, moving one moves them all.
 
 ## Design a custom style with AI
 
-For anything the settings don't cover, describe the look:
+For anything the settings don't cover, describe the look you want: how many words show at once, the colors, a background behind the text, and how words animate in. For example, "one word at a time, big and bold, with each word popping in". The AI writes a custom caption style for your project, with its own animation. Ask for changes the same way ("smaller", "less bounce", "move them higher").
 
-> One word at a time, big and bold, with each word popping in.
-
-> White text on a black pill, with the current word in yellow.
-
-> Podcast-clip captions: big, centered, two lines at most, with a soft shadow.
-
-The AI writes a custom caption style for your project, with its own animation. Ask for changes the same way ("smaller", "less bounce", "move them higher").
-
-{/* Visual: loops of the default caption style and two or three custom styles, same clip each time */}
+<Columns cols={2}>
+<Frame caption="The default style, with the spoken word in yellow.">
+  <video aria-label="The default style, with the spoken word in yellow" autoPlay muted loop playsInline src="/videos/output-default-captions.mp4" controls />
+</Frame>
+<Frame caption="A custom style the AI wrote: one word at a time, keywords in green">
+  <video aria-label="A custom style the AI wrote: one word at a time, keywords in green" autoPlay muted loop playsInline src="/videos/output-one-word-rise-captions.mp4" controls />
+</Frame>
+</Columns>
 
 To reuse a style in other projects, save it. See [save caption styles and graphics](/automate/saved-styles).
+
+For additional examples and styles to start with, see [5 Free Caption Styles](https://www.daydreamvideo.com/blog/animated-captions-claude-chatgpt).
+
+## Provide brand guidelines
+
+You can adjust the caption style according to the fonts, colors, and details of your brand guidelines. You can provide your brand guidelines by telling the AI its file path, or by dragging it or pasting it in to the chat. 
+
+<Frame caption="Paste in your brand guidelines to quickly style your caption.">
+  <video aria-label="Paste in your brand guidelines to quickly style your caption" src="/videos/brand-captions-demo.mp4" controls />
+</Frame>
 
 ## Edit caption text
 

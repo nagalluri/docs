@@ -6,25 +6,32 @@ description: "Describe a title, lower third, chart or animation and Claude or Ch
 
 To make motion graphics in Daydream, describe what you want in chat, like "a lower third with my name and title" or "an animated chart of our growth". The AI plans it, builds it as a clip on your timeline over your footage, and checks how it looks before handing it back to you.
 
-## Ask for a graphic
+## What you can ask for
 
-> Add a title card at the start that says "5 Tips for Better Sleep".
+| Graphic | For example |
+|---|---|
+| Title card | "a title card at the start that says 5 Tips for Better Sleep" |
+| Lower third | "my name and title when I first appear" |
+| Chart | "a bar chart of revenue growing over four quarters" |
+| Highlight | "highlight 'save 2 hours a day' as I say it, like a marker swipe" |
+| End card | "our logo animating in at the end, using logo.png" |
 
-> Add a lower third with my name, Maya Chen, and "Founder, Lumen" when I first appear.
-
-> Animate a bar chart showing revenue going from $10k to $80k over four quarters.
-
-> Highlight the words "save 2 hours a day" as I say them, like a marker swipe.
-
-> End the video with our logo animating in. Use logo.png from my assets.
-
-{/* Visual: loops of a title, a lower third, a chart and a marker highlight */}
+<Columns cols={2}>
+<Frame caption="A lower third the AI built from one sentence.">
+  <video aria-label="An animated lower third with a name and title" autoPlay muted loop playsInline src="/videos/output-lowerthird.mp4" controls />
+</Frame>
+<Frame caption="An animated graph.">
+  <video aria-label="An animated graph built by the AI" autoPlay muted loop playsInline src="/videos/output-graphexample.mp4" controls />
+</Frame>
+</Columns>
 
 ## The AI plans first, then builds
 
 For anything more than a simple title, the AI first describes what it's going to make: what's on screen, how it moves, and how long it lasts. It waits for you to approve or change the plan before building. That way you're not waiting on a graphic you didn't want.
 
-{/* Visual: still of the plan the AI shows for approval */}
+<Frame caption="The plan the AI shows before building a graphic.">
+  <img src="/images/guide/still-graphic-plan.png" alt="The AI describing its plan for an end card, covering timing, look and motion, before building it" style={{ maxWidth: '480px', margin: '0 auto' }} />
+</Frame>
 
 It builds one graphic at a time. For a sequence, like a title, then three tip cards, then an end card, it plans and builds the first, lets you see it, then moves to the next.
 
@@ -32,21 +39,15 @@ When it's done, it checks the graphic over your actual footage: whether text is 
 
 ## Change a graphic
 
-Ask for what you'd change:
-
-> Make the title bigger and slow down the entrance.
-
-> Change the colors to match our brand: navy and orange.
-
-> The lower third covers my face. Move it to the left.
-
-Or select the graphic on the timeline to move, trim and resize it like any other clip. To change its text or colors, ask the AI.
+Say what you'd change, like "make the title bigger", "use our brand colors, navy and orange" or "it covers my face, move it left". Or select the graphic on the timeline to move, trim and resize it like any other clip. To change its text or colors, ask the AI.
 
 ## Use your own images and footage
 
 Graphics can use images from your library, like logos, screenshots and photos. Mention the file by name or with **@**. Images stay linked to their file on your computer, so don't move or delete them while you're still using the graphic.
 
+<Warning>
 Graphics can also include video, like a picture-in-picture card or a side-by-side comparison. Use this sparingly: every video inside a graphic slows down playback and export, a lot on Windows. For effects on your own footage, like blurring the background or putting text behind you, use [effects](/style/background-and-text-behind) instead.
+</Warning>
 
 ## Put graphics behind you or on the beat
 
@@ -61,11 +62,31 @@ Graphics can also include video, like a picture-in-picture card or a side-by-sid
 
 ## Reuse a graphic
 
-Save a graphic you like, such as an intro or a lower third, and drop it into future videos. See [save caption styles and graphics](/automate/saved-styles).
+Save a graphic you like, such as an intro or a lower third, to drop it into future videos without having to rebuild it. See [save caption styles and graphics](/automate/saved-styles).
 
 ## Graphics in exports
 
 MP4 exports include graphics as they look in the preview. When you send your edit to Premiere Pro, DaVinci Resolve, Final Cut Pro or CapCut, each graphic becomes a video clip with a transparent background, at 1080p or 4K.
+
+## Example graphics
+
+<Frame caption="A graph for a historical explainer">
+  <video aria-label="An animated graph for a historical explainer video" autoPlay muted loop playsInline src="/videos/output-voxgraph.mp4" controls />
+</Frame>
+
+<Columns cols={3}>
+  <Frame caption="A visual hook with floating objects">
+    <video aria-label="An animated hook with objects floating around the frame" autoPlay muted loop playsInline src="/videos/output-floatingobjects.mp4" controls />
+  </Frame>
+
+  <Frame caption="3 paper cranes circling and flying">
+    <video aria-label="Three paper cranes circling and flying away" autoPlay muted loop playsInline src="/videos/output-papercranes.mp4" controls />
+  </Frame>
+
+  <Frame caption="A title with images that slide in">
+    <video aria-label="An animated title with images sliding in" autoPlay muted loop playsInline src="/videos/output-titleimages.mp4" controls />
+  </Frame>
+</Columns>
 
 ## Related pages
 

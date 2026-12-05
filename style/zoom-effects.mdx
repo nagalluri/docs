@@ -6,19 +6,27 @@ description: "Add punch-in zooms, slow push-ins, slides and fades in Daydream by
 
 To add a zoom in effect in Daydream, ask the AI something like "punch in when I say 'the price'" or "slow push-in over my intro". It animates the clip with keyframes, using a springy ease that moves like a real camera settling.
 
-## Ask for a zoom or move
+## What you can ask for
 
-> Punch in when I say "the price", then back out after the sentence.
+| Move | For example |
+|---|---|
+| Punch-in | "punch in when I say 'the price'" |
+| Slow push-in | "a slow push-in over the first 5 seconds" |
+| Zoom on a spot | "zoom in on the Save button when I click it" |
+| Zooms throughout | "a subtle zoom on every B-roll shot" |
+| Slides and fades | "slide the title in from the left" |
 
-> Slow push-in over the first 5 seconds.
-
-> Zoom in on the top left of the screen when I click the Save button.
-
-> Add a subtle zoom to every B-roll shot.
-
-> Slide the title in from the left and fade it out at the end.
-
-{/* Visual: loops of a punch-in, a slow push-in, and a punch-in with motion blur */}
+<Columns cols={3}>
+<Frame caption="Punch-in">
+  <video autoPlay muted loop playsInline className="w-full rounded-xl" src="/images/guide/zoom-punch-in.mp4" aria-label="Punch-in"></video>
+</Frame>
+<Frame caption="Slow push-in">
+  <video autoPlay muted loop playsInline className="w-full rounded-xl" src="/images/guide/zoom-push-in.mp4" aria-label="Slow push-in"></video>
+</Frame>
+<Frame caption="Punch-in with motion blur">
+  <video autoPlay muted loop playsInline className="w-full rounded-xl" src="/images/guide/zoom-punch-in-motion-blur.mp4" aria-label="Punch-in with motion blur"></video>
+</Frame>
+</Columns>
 
 A **punch-in** is a quick zoom that snaps in and settles, good for emphasis in talking-head videos. A **push-in** is slow and steady, good for drawing attention over a few seconds. If you don't say which, the AI picks based on how you describe it.
 
@@ -26,21 +34,13 @@ It can zoom on a specific spot, like your face, a product or part of a screen re
 
 ## Add motion blur
 
-For a smoother, more cinematic move, ask for motion blur:
-
-> Add motion blur to the zooms.
-
-Motion blur smears the picture along the direction of movement, the way a real camera shutter does, so fast zooms look less digital.
+For a smoother, more cinematic move, ask for motion blur on the zooms. Motion blur smears the picture along the direction of movement, the way a real camera shutter does, so fast zooms look less digital.
 
 ## Fades and crossfades
 
-The same keyframes control opacity, so the AI can fade clips in and out:
+The same keyframes control opacity, so the AI can fade in from black at the start, fade out at the end, or crossfade between two clips.
 
-> Fade in from black at the start and fade out at the end.
-
-> Crossfade between these two clips.
-
-There's no transitions menu in Daydream. For anything beyond fades, see [custom effects and transitions](/style/custom-effects-and-transitions).
+For crossfades and every other kind of transition, see [add transitions](/style/transitions).
 
 ## Keyframes by hand
 

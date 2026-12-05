@@ -1,12 +1,14 @@
 ---
-title: "How to edit video with Claude or ChatGPT"
+title: "Working with Claude or ChatGPT in Daydream"
 sidebarTitle: "How to work with the AI"
-description: "How the AI edits your Daydream timeline, how to write prompts that get the edit you want, how to point it at clips and words, and which Claude or ChatGPT model to pick."
+description: "How the AI edits your Daydream timeline, how to ask for the edit you want, how to point it at clips and words, and which Claude or ChatGPT model to use."
 ---
 
 In Daydream, you edit with Claude or ChatGPT by describing what you want in the chat panel. The AI makes the change on your timeline while you watch, and every change it makes is a normal edit you can undo, adjust by hand, or ask it to redo.
 
-{/* Visual: one AI turn sped up, the prompt typed in chat and the timeline changing as the AI works */}
+<Frame caption="Asking the AI to cut the silences and bad takes, with the timeline changing as it works.">
+  <video autoPlay muted loop playsInline className="w-full rounded-xl" src="/images/guide/ui-ai-cut.mp4" aria-label="Asking the AI to cut the silences and bad takes, with the timeline changing as it works."></video>
+</Frame>
 
 ## What the AI can see and do
 
@@ -25,7 +27,7 @@ It also checks its own work. After a change, it usually looks at frames from the
 ## What it can't do yet
 
 - Generate video, music or sound effects. It works with what you import.
-- Use a transitions menu. There isn't one, but it can make fades and custom transitions. See [custom effects and transitions](/style/custom-effects-and-transitions).
+- Use a transitions menu. There isn't one, but it can make fades and custom transitions. See [add transitions](/style/transitions).
 - Make square or 4:5 videos. Projects are 16:9 or 9:16.
 - Tell speakers apart in a transcript.
 
@@ -52,6 +54,11 @@ A few habits help:
 You don't have to describe everything in words.
 
 - Type **@** to mention a video or image from your library by name.
+
+<Frame caption="Typing @ in the chat lists matching files from your library.">
+  <img src="/images/guide/still-mention-menu.png" alt="Typing @edit in the chat box shows matching clips from the library" style={{ maxWidth: '420px', margin: '0 auto' }} />
+</Frame>
+
 - Select clips on the timeline before you send a message. The AI gets them as context, so "make these black and white" knows which clips you mean.
 - Select words in the transcript the same way, then ask about them ("cut this sentence", "add B-roll here").
 - Drag files into the chat or paste an image, like a reference frame for a look you want or a logo. You can attach up to 20 files at once.
@@ -72,14 +79,14 @@ Pick the model from the menu under the chat box. Claude and ChatGPT each have fo
 
 | Claude | ChatGPT | When to use it |
 |---|---|---|
-| Fable 5.2 (Most intelligent) | GPT-6 Astra (Most capable) | Motion graphics, complex looks, long multi-step edits |
-| Opus 5.5 (Best for complex tasks) | GPT-6.1 Sol (Best for complex tasks) | The default. Good at everything |
-| Sonnet 5.5 (Best for daily use) | GPT-6.1 Terra (Balanced speed and quality) | Everyday cuts and captions, a bit faster |
-| Haiku 5.5 (Cheapest and fastest) | GPT-6 Luna (Fast and efficient) | Quick, small changes |
+| Fable 5.2 (Most intelligent) | GPT-6 Astra (Most capable) | Motion graphics, complex looks, long multi-step edits. Uses the most tokens. |
+| Opus 5.5 (Best for complex tasks) | GPT-6.1 Sol (Best for complex tasks) | The default. Good at everything. |
+| Sonnet 5.5 (Best for daily use) | GPT-6.1 Terra (Balanced speed and quality) | Everyday cuts and captions, a bit faster. |
+| Haiku 5.5 (Cheapest and fastest) | GPT-6 Luna (Fast and efficient) | Quick, small changes. Inconsistent for editing or motion graphics. |
 
 The same menu has an **Effort** setting that controls how long the model thinks before acting. **Default** is right for most edits.
 
-Faster models use less of your Claude or ChatGPT plan's usage. A chat stays with one provider, so to switch between Claude and ChatGPT, start a new chat.
+A chat stays with one provider, so to switch between Claude and ChatGPT, start a new chat.
 
 ## Chats and history
 

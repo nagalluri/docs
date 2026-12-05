@@ -6,19 +6,24 @@ description: "Mix audio in Daydream: lower music under your voice, quiet breaths
 
 To lower music under your voice in Daydream, ask the AI ("put the music 12 dB under my voice") or drag down the music track's fader. The AI can also quiet breaths and mouth clicks, add fades, and dip the music only while you're talking.
 
-## Ask the AI
+## What the AI can do
 
-> Put the music 12 dB under my voice.
+| You want | Say something like |
+|---|---|
+| Music under your voice | "put the music 12 dB under my voice" |
+| Music that dips only while you talk | "lower the music while I'm talking" |
+| Quieter breaths | "clean up the breathing sounds" |
+| A fade | "fade the music out at the end" |
+| One clip quieter | "the B-roll at 0:30 is too loud" |
 
-> Lower the music while I'm talking and bring it back up in the gaps.
-
-> Clean up the breathing sounds in my voiceover.
-
-> Fade the music out over the last 3 seconds.
-
-> The B-roll at 0:30 is too loud. Turn it down.
-
-{/* Visual: before/after audio pair, music under voice */}
+<Columns cols={2}>
+<Frame caption="Before: music at full volume.">
+  <video controls playsInline preload="metadata" className="w-full rounded-xl" src="/images/guide/mix-before.mp4#t=0.1" aria-label="Before: music at full volume."></video>
+</Frame>
+<Frame caption="After: music 14 dB under the voice.">
+  <video controls playsInline preload="metadata" className="w-full rounded-xl" src="/images/guide/mix-after.mp4#t=0.1" aria-label="After: music 14 dB under the voice."></video>
+</Frame>
+</Columns>
 
 ## Breaths and mouth clicks
 
@@ -26,7 +31,9 @@ Cutting breaths out often makes speech sound rushed, so the AI lowers the volume
 
 The dips show up as points on the clip's volume line, so you can drag any of them or remove one you don't want. Asking again on the same section won't make it any quieter.
 
-{/* Visual: before/after audio pair, breaths lowered */}
+<Frame caption="Asking the AI to reduce breathing sounds.">
+  <video aria-label="Asking the AI to reduce breathing sounds" src="/videos/remove-breathing-demo-12-02-1444.mp4" controls />
+</Frame>
 
 ## Mix by hand
 
