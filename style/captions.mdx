@@ -1,7 +1,7 @@
 ---
 title: "How to add captions and subtitles to a video automatically"
 sidebarTitle: "Add captions"
-description: "Generate captions from your transcript in Daydream, choose how they split into lines, highlight the spoken word, and ask Claude or ChatGPT to design a custom animated style."
+description: "Generate captions from your transcript in Daydream, highlight the spoken word, and ask Claude or ChatGPT to design a custom animated caption style."
 ---
 
 To add captions in Daydream, transcribe your video, then click the captions button in the timeline toolbar or ask the AI to "add captions". Daydream builds them from your transcript, timed word by word, on their own **CC** track. The same steps work for subtitles.
@@ -14,7 +14,7 @@ You need a transcript first (see [edit by transcript](/edit/remove-silences)). T
 - ask the AI to add them.
 
 <Frame caption="One click on the captions button. The spoken word is highlighted as it plays.">
-  <video src="/videos/generate-captions-demo.mp4" controls />
+  <video aria-label="One click on the captions button. The spoken word is highlighted as it plays" src="/videos/generate-captions-demo.mp4" controls />
 </Frame>
 
 By default, each caption holds up to 6 words. You can ask for full sentences, splits at natural pauses like commas, or any number of words.
@@ -51,10 +51,10 @@ For anything the settings don't cover, describe the look you want: how many word
 
 <Columns cols={2}>
 <Frame caption="The default style, with the spoken word in yellow.">
-  <video autoPlay muted loop playsInline src="/videos/output-default-captions.mp4" controls />
+  <video aria-label="The default style, with the spoken word in yellow" autoPlay muted loop playsInline src="/videos/output-default-captions.mp4" controls />
 </Frame>
 <Frame caption="A custom style the AI wrote: one word at a time, keywords in green">
-  <video autoPlay muted loop playsInline src="/videos/output-one-word-rise-captions.mp4" controls />
+  <video aria-label="A custom style the AI wrote: one word at a time, keywords in green" autoPlay muted loop playsInline src="/videos/output-one-word-rise-captions.mp4" controls />
 </Frame>
 </Columns>
 
@@ -67,7 +67,7 @@ For additional examples and styles to start with, see [5 Free Caption Styles](ht
 You can adjust the caption style according to the fonts, colors, and details of your brand guidelines. You can provide your brand guidelines by telling the AI its file path, or by dragging it or pasting it in to the chat. 
 
 <Frame caption="Paste in your brand guidelines to quickly style your caption.">
-  <video src="/videos/brand-captions-demo.mp4" controls />
+  <video aria-label="Paste in your brand guidelines to quickly style your caption" src="/videos/brand-captions-demo.mp4" controls />
 </Frame>
 
 ## Edit caption text

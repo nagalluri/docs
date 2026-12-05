@@ -6,8 +6,8 @@ description: "Color correct and grade video in Daydream by describing the look t
 
 To color grade in Daydream, select your clip and describe what you want: "fix the white balance", "brighten my face", or "give it a warm, filmic look". The AI adjusts the same controls you see in the **Color** panel, then measures the result with video scopes to check its work.
 
-<Frame caption="1 video comparing the original log footage, color corrected footage, and graded footage.">
-  ![Hero Color Grade 16x9](/images/hero-color-grade-16x9.webp "Hero Color Grade 16x9")
+<Frame caption="The same shot as log footage, color corrected, and graded.">
+  ![Log footage of a park shown flat, then color corrected, then with a warm graded look](/images/hero-color-grade-16x9.webp)
 </Frame>
 
 ## Correct first, then grade
@@ -20,7 +20,7 @@ Color correction fixes problems from the shoot, like exposure or white balance, 
 | Grade | A warm, filmic look, teal shadows and orange highlights, greener greens, less yellow |
 
 <Frame caption="Color correcting a clip's white balance.">
-  <video autoPlay muted loop playsInline src="/videos/color-correct-demo-12-04-1247.mp4" controls />
+  <video aria-label="Color correcting a clip's white balance" autoPlay muted loop playsInline src="/videos/color-correct-demo-12-04-1247.mp4" controls />
 </Frame>
 
 ## Log footage
@@ -38,8 +38,8 @@ For most cameras, Daydream reads the file's metadata, sets the camera profile wh
 
 You can mix log and normal footage in one timeline. Each clip keeps its own camera profile.
 
-<Frame>
-  <video autoPlay muted loop playsInline src="/videos/colorgradexampleyt-1.mp4" controls />
+<Frame caption="Asking the AI to grade log footage.">
+  <video aria-label="Asking the AI to grade log footage" autoPlay muted loop playsInline src="/videos/color-grade-log-footage.mp4" controls />
 </Frame>
 
 ## LUTs
@@ -78,7 +78,7 @@ Select one video clip and open the **Color** panel:
 
 <Frame caption="The Color panel, with the AI's grade on the sliders and the waveform below.">
   <img
-    src="/images/Screenshot-2026-12-04-at-1.03.01-PM.png"
+    src="/images/color-panel-graded.png"
     alt="The Color panel with graded sliders and the waveform"
     style={{ maxWidth: "360px", width: "100%", margin: "0 auto" }}
   />

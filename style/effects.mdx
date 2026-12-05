@@ -8,17 +8,17 @@ To add an effect in Daydream, describe it to the AI: "add film grain", "make thi
 
 There's no effects menu to pick from. Anything you can describe, the AI can make, from a light vignette to a CRT screen or a glitch. 
 
-## Example Effects
+## Example effects
 
 <Columns cols={3}>
 <Frame caption="Film grain">
   <video autoPlay muted loop playsInline className="w-full rounded-xl" src="/images/guide/fx-film-grain.mp4" aria-label="Film grain on a talking-head clip"></video>
 </Frame>
-<Frame caption="Beauty Filter">
-  <video autoPlay muted loop playsInline src="/videos/output-beautyfilter.mp4" controls />
+<Frame caption="Beauty filter">
+  <video aria-label="A beauty filter smoothing the speaker's skin, next to the original" autoPlay muted loop playsInline src="/videos/output-beautyfilter.mp4" controls />
 </Frame>
 <Frame caption="Fish eye">
-  <video autoPlay muted loop playsInline src="/videos/output-fisheye.mp4" controls />
+  <video aria-label="A fish eye lens look on a talking-head clip" autoPlay muted loop playsInline src="/videos/output-fisheye.mp4" controls />
 </Frame>
 <Frame caption="VHS">
   <video autoPlay muted loop playsInline className="w-full rounded-xl" src="/images/guide/fx-vhs.mp4" aria-label="A VHS tape look on a talking-head clip"></video>
@@ -38,6 +38,7 @@ These are examples, not a fixed list. Describe the look in your own words and th
 | Effect | What it looks like | For example |
 |---|---|---|
 | Film grain | Moving grain, strongest in the midtones like real film | "subtle film grain on every clip" |
+| Beauty filter | Smoother skin and a softer, flattering look | "a subtle beauty filter on me" |
 | Vignette | Darker edges that pull the eye to the center | "a light vignette" |
 | VHS | Tracking wobble, colors bleeding sideways, tape noise and scanlines | "make the intro look like an old VHS tape" |
 | Glitch | Row tearing, RGB split and noise | "a glitch as each clip starts" |
@@ -77,21 +78,21 @@ An effect can use the same cutout as [background blur](/style/background-and-tex
 
 The first time an effect like this runs on a clip, Daydream analyzes the clip to find you, which takes about 2 minutes per minute of footage.
 
-## Add Custom Lighting Effects
+## Custom lighting effects
 
-Add fake sunlight, RGB lights, spotlights and more all with custom effects. Just ask the AI to add it and it helps you include a reference photo. It'll isolate the foreground and create a custom lighting effect in the background. See some of our lighting examples below.
+Ask the AI for sunlight through a window, colored RGB lights, a spotlight or other lighting, and attach a reference photo if you have a look in mind. The AI separates you from the background and adds the light behind you. See some of our lighting examples below.
 
 <Columns cols={3}>
   <Frame caption="Sunbeam">
-    <video autoPlay muted loop playsInline src="/videos/output-sunbeam-1.mp4" controls />
+    <video aria-label="Sunlight through a window falling on the wall behind the speaker" autoPlay muted loop playsInline src="/videos/output-sunbeam-1.mp4" controls />
   </Frame>
 
-  <Frame caption="RGB Tube Lights">
-    <video autoPlay muted loop playsInline src="/videos/output-rgb.mp4" controls />
+  <Frame caption="RGB tube lights">
+    <video aria-label="Colored RGB tube lights glowing behind the speaker" autoPlay muted loop playsInline src="/videos/output-rgb.mp4" controls />
   </Frame>
 
-  <Frame caption="Spotlight with Leaf Gobo">
-    <video autoPlay muted loop playsInline src="/videos/output-leafgobo.mp4" controls />
+  <Frame caption="Spotlight through leaves">
+    <video aria-label="A spotlight through leaves casting shadows behind the speaker" autoPlay muted loop playsInline src="/videos/output-leafgobo.mp4" controls />
   </Frame>
 </Columns>
 
