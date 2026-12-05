@@ -1,23 +1,70 @@
 ---
-title: "Welcome to Daydream"
-description: "Daydream is a powerful desktop application that lets you edit videos using AI agents like Claude Code and Codex in an easy-to-use interface."
+title: "Daydream Docs"
+sidebarTitle: "What is Daydream"
+description: "Daydream is an AI video editor for Claude and ChatGPT. It gives your AI a full editing toolkit and shows every edit in real time. Free on Mac and Windows."
 ---
 
-Edit your video by describing what you want, and an agent like Claude Code or Codex makes it happen: cut bad takes, add b-roll, or generate captions and motion graphics. Collaborate with the AI to edit videos faster using Daydream's familiar timeline interface. All of your footage stays local on your device and is never uploaded or stored in the cloud.
+Daydream is a video editor built for editing with AI. It transcribes your footage and watches your B-roll, so your AI knows what's being said and what's on screen, and can make precise edits instead of guessing.
 
-<Frame>
-  <img className="block dark:hidden" src="/images/overview-light.png" alt="Daydream editor, overview of the workspace" style={{ borderRadius: '0.5rem' }} />
-  <img className="hidden dark:block" src="/images/overview-dark.png" alt="Daydream editor, overview of the workspace" style={{ borderRadius: '0.5rem' }} />
+Your video files stay on your computer, so there's no uploading and no waiting on large files. Daydream connects to the AI you already use, so it fits into your existing workflow.
+
+<Frame caption="Daydream in action: a real edit of a Q&A video, removing silences and bad takes, color grading, and adding motion graphics by asking the AI.">
+  <video controls playsInline preload="metadata" className="w-full rounded-xl" poster="https://www.daydreamvideo.com/demo-thumb.webp" src="https://www.daydreamvideo.com/demo_daydream_in_action.mp4" aria-label="Daydream in action: editing a Q&A video by asking the AI to remove silences and bad takes, color grade, and add motion graphics"></video>
 </Frame>
 
-## What you can do
+## What can you do with it?
 
-- Remove bad takes, silences, and filler words by editing your transcript
-- Add b-roll to your video just by describing it
-- Create custom captions from your transcript
-- Create motion graphics from a prompt or a template
-- Export to MP4, or to Final Cut, DaVinci Resolve, and Premiere
+Daydream handles the tedious parts of editing and still lets you shape the edit the way you want. Here are some of the things you can do with it:
 
-## Make your first video
+- Cut silences, filler words and bad takes by reading the transcript instead of scrubbing the timeline.
+- Add B-roll by describing it ("put the shot of the coffee being poured here"), because the AI has already watched your footage.
+- Create motion graphics.
+- Color grade your footage or apply a custom LUT.
+- Add captions with your own custom style.
+- Add effects like zooms and blurs.
+- Add transitions between clips, from crossfades to glitch cuts.
+- Cut montages to the beat of a song.
+- Export an MP4, or send the edit to Premiere Pro, DaVinci Resolve, Final Cut Pro or CapCut to finish it there.
+- Save your created graphics, caption styles and editing preferences for future edits ([saved styles](/automate/saved-styles)).
+- Automate future edits by saving instructions as [recipes](/automate/recipes).
 
-The best way to learn Daydream is to use it. Check out [Getting Started](/getting-started) to begin editing.
+Everything the AI does lands on the timeline as normal clips, keyframes and settings, so you can always see what it changed and adjust it yourself.
+
+## What do you need?
+
+- A Mac (Apple silicon, or an Intel Mac from 2016 or later, on macOS 13 or later) or a Windows 10 or 11 PC.
+- A Claude or ChatGPT subscription. The AI runs on your own account, and Daydream sets up the connection for you.
+- A Daydream account. The free plan includes the full editor and unlimited exports with no watermark. See [plans and limits](/help/plans-and-limits).
+
+## Where to start
+
+If you're new, start here. These cover the steps you'll use on every edit.
+
+<CardGroup cols={3}>
+  <Card title="Install Daydream" icon="download" href="/install">
+    Download it for Mac or Windows and sign in.
+  </Card>
+  <Card title="Connect Claude or ChatGPT" icon="plug" href="/connect-claude-chatgpt">
+    Sign in with the AI account you already have.
+  </Card>
+  <Card title="How an edit works" icon="film" href="/first-video">
+    Import, cut, add B-roll and captions, then export.
+  </Card>
+</CardGroup>
+
+## Find what you need
+
+<CardGroup cols={2}>
+  <Card title="Edit your video" icon="scissors" href="/edit/remove-silences">
+    Cut silences and bad takes, add B-roll, sync audio and edit to the beat.
+  </Card>
+  <Card title="Style your video" icon="wand-magic-sparkles" href="/style/captions">
+    Captions, motion graphics, zooms, color, background effects and custom looks.
+  </Card>
+  <Card title="Finish" icon="file-export" href="/finish/export">
+    Export for YouTube, TikTok and Reels, or send to Premiere, Resolve, Final Cut or CapCut.
+  </Card>
+  <Card title="Automate future edits" icon="repeat" href="/automate/preferences">
+    Teach the AI your preferences, save styles, and run recipes on new videos.
+  </Card>
+</CardGroup>

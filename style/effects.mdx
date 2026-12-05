@@ -1,0 +1,134 @@
+---
+title: "How to add VHS, glitch and custom video effects with AI"
+sidebarTitle: "Add effects"
+description: "Add VHS, glitch, film grain, face blur and any look you can describe in Daydream. Ask Claude or ChatGPT and the AI builds the effect on your clip."
+---
+
+To add an effect in Daydream, describe it to the AI: "add film grain", "make this clip look like an old VHS tape", or "blur the license plate". The AI builds the effect for the clips you mean, and you can ask for it stronger, weaker or gone at any time.
+
+There's no effects menu to pick from. Anything you can describe, the AI can make, from a light vignette to a CRT screen or a glitch. 
+
+## Example effects
+
+<Columns cols={3}>
+<Frame caption="Film grain">
+  <video autoPlay muted loop playsInline className="w-full rounded-xl" src="/images/guide/fx-film-grain.mp4" aria-label="Film grain on a talking-head clip"></video>
+</Frame>
+<Frame caption="Beauty filter">
+  <video aria-label="A beauty filter smoothing the speaker's skin, next to the original" autoPlay muted loop playsInline src="/videos/output-beautyfilter.mp4" controls />
+</Frame>
+<Frame caption="Fish eye">
+  <video aria-label="A fish eye lens look on a talking-head clip" autoPlay muted loop playsInline src="/videos/output-fisheye.mp4" controls />
+</Frame>
+<Frame caption="VHS">
+  <video autoPlay muted loop playsInline className="w-full rounded-xl" src="/images/guide/fx-vhs.mp4" aria-label="A VHS tape look on a talking-head clip"></video>
+</Frame>
+<Frame caption="Glitch">
+  <video autoPlay muted loop playsInline className="w-full rounded-xl" src="/images/guide/fx-glitch-cut.mp4" aria-label="A glitch effect with row tearing and RGB split"></video>
+</Frame>
+<Frame caption="Dither">
+  <video autoPlay muted loop playsInline className="w-full rounded-xl" src="/images/guide/fx-dither.mp4" aria-label="A two-color dither look"></video>
+</Frame>
+</Columns>
+
+## What effects can you ask for?
+
+These are examples, not a fixed list. Describe the look in your own words and the AI works out how to make it.
+
+| Effect | What it looks like | For example |
+|---|---|---|
+| Film grain | Moving grain, strongest in the midtones like real film | "subtle film grain on every clip" |
+| Beauty filter | Smoother skin and a softer, flattering look | "a subtle beauty filter on me" |
+| Vignette | Darker edges that pull the eye to the center | "a light vignette" |
+| VHS | Tracking wobble, colors bleeding sideways, tape noise and scanlines | "make the intro look like an old VHS tape" |
+| Glitch | Row tearing, RGB split and noise | "a glitch as each clip starts" |
+| CRT screen | A curved old TV with scanlines | "make this look like an old CRT TV" |
+| Dither, halftone, pixel art | The picture reduced to dots, pixels or a few colors | "a comic-book halftone" |
+| Lens and glass | Fish eye, water ripples, ribbed glass | "a fish eye lens" |
+| Chromatic aberration | Red and blue fringes pulling apart | "a chromatic aberration that builds toward the end" |
+| Motion blur | Smears fast zooms and moves like a camera shutter | "add motion blur to the zooms" |
+| Blur | Blurs a whole clip, useful behind text | "blur the B-roll under the title" |
+| Window frame | A rounded, padded window with a shadow, which moves with your zooms | "frame the screen recording like a Mac window" |
+
+The AI checks that the effect plays smoothly on your computer. If it's too heavy, it makes a lighter version. Then it looks at a frame of the result before telling you it's done.
+
+## How to change or remove an effect
+
+Ask for the change the way you'd describe it: "less grain", "thinner scanlines", "pink dots instead of black", "make it flicker less" or "turn off the vignette". One request can change every clip the effect is on, and you can undo it in one step.
+
+You can stack effects on one clip, like grain plus a vignette.
+
+## How to blur a face or license plate
+
+Tell the AI what to hide and where it is, like the face of the person on the right or the logo on a laptop, and whether you want it blurred or pixelated.
+
+<Frame caption="A face blurred and followed as she moves.">
+  <video autoPlay muted loop playsInline className="w-full rounded-xl" style={{ maxWidth: '320px', margin: '0 auto' }} src="/images/guide/fx-privacy-blur.mp4" aria-label="A face blurred and followed as she moves"></video>
+</Frame>
+
+The AI selects the thing you mean on the first frame and follows it through the clip. Selecting by pointing sometimes grabs more than you meant, like the whole laptop instead of the logo, so the AI checks a frame and narrows it down. Following an object takes a few minutes per minute of footage, analyzed on your computer.
+
+## Effects on only the background or only the person
+
+An effect can use the same cutout as [background blur](/style/background-and-text-behind), so it only touches one part of the frame, like grain only on the background, or a blue wash behind you while you stay in normal color.
+
+<Frame caption="The background washed in blue, the speaker left in normal color.">
+  <video autoPlay muted loop playsInline className="w-full rounded-xl" style={{ maxWidth: '320px', margin: '0 auto' }} src="/images/guide/custom-background-wash.mp4" aria-label="The background washed in blue while the speaker stays in normal color"></video>
+</Frame>
+
+The first time an effect like this runs on a clip, Daydream analyzes the clip to find you, which takes about 2 minutes per minute of footage.
+
+## Custom lighting effects
+
+Ask the AI for sunlight through a window, colored RGB lights, a spotlight or other lighting, and attach a reference photo if you have a look in mind. The AI separates you from the background and adds the light behind you. See some of our lighting examples below.
+
+<Columns cols={3}>
+  <Frame caption="Sunbeam">
+    <video aria-label="Sunlight through a window falling on the wall behind the speaker" autoPlay muted loop playsInline src="/videos/output-sunbeam-1.mp4" controls />
+  </Frame>
+
+  <Frame caption="RGB tube lights">
+    <video aria-label="Colored RGB tube lights glowing behind the speaker" autoPlay muted loop playsInline src="/videos/output-rgb.mp4" controls />
+  </Frame>
+
+  <Frame caption="Spotlight through leaves">
+    <video aria-label="A spotlight through leaves casting shadows behind the speaker" autoPlay muted loop playsInline src="/videos/output-leafgobo.mp4" controls />
+  </Frame>
+</Columns>
+
+## Transitions
+
+Transitions between clips, from crossfades to whip pans and glitch cuts, have their own page: [add transitions](/style/transitions).
+
+## Effects that move with the music
+
+Effects can react to the song on your timeline, hitting on every beat or growing with how loud the music is. Ask for a zoom punch on every beat, a background glow that pulses with the music, or a flash and shake on the drop. See [edit to the beat](/edit/edit-to-the-beat) for how Daydream finds the beats.
+
+<Frame caption="A zoom punch and flash on every beat.">
+  <video controls playsInline preload="metadata" className="w-full rounded-xl" style={{ maxWidth: '320px', margin: '0 auto' }} src="/images/guide/custom-beat-pulse.mp4#t=0.1" aria-label="A zoom punch and flash on every beat of the music"></video>
+</Frame>
+
+## On clips or on the whole video
+
+Effects go on the clips you ask about, so captions and titles stay clean. Some, like grain and vignette, can go over the whole frame, text included, if you ask for "film grain over everything".
+
+## Effects in exports
+
+MP4 exports include every effect. When you send your edit to Premiere Pro, DaVinci Resolve, Final Cut Pro or CapCut:
+
+- effects on clips are rendered into new video files while **Keep color grade & effects** is on (the default)
+- effects that move with the music go on a new track above the original clip, which stays underneath so you can still edit it
+- motion blur, window frames and effects over the whole frame aren't included
+
+## Good to know
+
+- Effects are added through the AI. There's no effects panel yet, so to change one, ask.
+- An effect belongs to the project it was made in. To use the same look in another project, ask for it again, or save the steps in a [recipe](/automate/recipes).
+- If your computer's graphics restart, Daydream may switch off an effect to stay stable. Ask the AI to turn it back on.
+
+## Related pages
+
+- [Blur your background and put text behind you](/style/background-and-text-behind)
+- [Color grade your footage](/style/color-grading)
+- [Add zooms and camera moves](/style/zoom-effects)
+- [Edit to the beat](/edit/edit-to-the-beat)

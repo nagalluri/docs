@@ -1,0 +1,59 @@
+---
+title: "How to sync external audio with video"
+sidebarTitle: "Sync audio and cameras"
+description: "Sync a separate mic, second camera or screen recording to your video in Daydream by matching their audio, and build a picture-in-picture that stays in sync."
+---
+
+To sync a separate mic or a second camera with your video in Daydream, put both on the timeline and ask the AI to sync them. It lines them up by matching their audio, the same way editors sync by waveform, and can link them so later cuts keep them together.
+
+## Sync a mic or second camera
+
+<Steps>
+  <Step title="Put both recordings on the timeline">
+    Import them and place them on the timeline. Rough positions are fine.
+  </Step>
+  <Step title="Ask the AI to sync them">
+    Tell the AI which recording is the main one and what to line up with it, like your lav mic and your camera, or a B camera and an A camera. Ask it to link them too.
+  </Step>
+</Steps>
+
+The clip you name as the main one stays where it is, and the others move to match it. Linking means a cut, trim or transcript edit later applies to all of them, so they never drift apart. Measuring takes a few seconds for short clips and a few minutes for long 4K files.
+
+Once they're synced, you'll usually want only one audio source. Ask the AI to "mute the camera audio", or click the eye button on that audio track, which hides everything on that track.
+
+<Frame caption="Asking the AI to sync the clips and showing the waveforms matching up.">
+  <video aria-label="Asking the AI to sync the clips and showing the waveforms matching up" autoPlay muted loop playsInline src="/videos/sync-clips-part-1-sync-and-link-12-04-1038.mp4" controls />
+</Frame>
+
+## Picture-in-picture: screen recording and face cam
+
+For a tutorial or a reaction video, you can put a small face cam over a full-screen recording. Ask the AI to put the face cam in a corner, sync the two by their audio, and link them.
+
+The AI syncs the two recordings, shrinks the face cam, positions it, and links everything. Because they're linked, cutting silences from your narration removes the same moment from the screen recording too.
+
+To give the screen recording a rounded, shadowed window look, ask for the window frame effect. See [add effects](/style/effects).
+
+<Frame caption="Asking the AI to set up a picture-in-picture and showing the result with a face cam in the corner of a screen recording.">
+  <video aria-label="Asking the AI to set up a picture-in-picture and showing the result with a face cam in the corner of a screen recording" autoPlay muted loop playsInline src="/videos/sync-clips-part-2-picture-in-picture-12-04-1038.mp4" controls />
+</Frame>
+
+## When syncing doesn't work
+
+Syncing needs both recordings to have picked up the same sound. It won't work when:
+
+- one recording is silent, like a screen recording without audio
+- the recordings were made in different rooms
+- a clip's speed has been changed from 1x
+- the clips don't overlap in time at all
+
+In those cases, the AI tells you it couldn't find a match rather than guessing. Give it something to line up instead, like a clap at the start ("sync them on the clap at the beginning") or a phrase both recordings caught.
+
+You can also line clips up by hand: drag one until the waveforms match, then ask the AI to link them.
+
+On long recordings, the AI may warn about drift, which means the two devices' clocks ran at slightly different speeds. The sync is most accurate in the middle, so check the start and end by ear.
+
+## Related pages
+
+- [Edit on the timeline](/edit/timeline)
+- [Mix your sound](/edit/mix-sound)
+- [Edit by transcript](/edit/remove-silences)
