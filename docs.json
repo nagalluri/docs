@@ -145,6 +145,10 @@
     {
       "source": "/style/custom-effects-and-transitions",
       "destination": "/style/effects"
+    },
+    {
+      "source": "/38f2a58971b50296c030e3839d34f423.txt",
+      "destination": "https://www.daydreamvideo.com/38f2a58971b50296c030e3839d34f423.txt"
     }
   ],
   "integrations": {
